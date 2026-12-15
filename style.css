@@ -1,0 +1,10 @@
+* { box-sizing: border-box; margin: 0; padding: 0; user-select: none; }
+body { background: #05060e; color: white; font-family: Arial, sans-serif; overflow: hidden; }
+#game-wrapper { width: 100%; height: 100dvh; max-width: 900px; margin: auto; background: radial-gradient(circle, #0d122b, #05060e); }
+#top-bar { display: flex; justify-content: space-around; align-items: center; padding: 15px; background: #080d20; color: #00f3ff; }
+#canvas-container { position: relative; height: calc(100dvh - 60px); }
+canvas { width: 100%; height: 100%; display: block; }
+.overlay-screen { position: absolute; inset: 0; background: rgba(5,7,18,.9); display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 25px; text-align: center; }
+h1 { color: #00f3ff; text-shadow: 0 0 20px #00f3ff; font-size: clamp(28px,7vw,55px); }
+button { padding: 14px 25px; border: 1px solid #00f3ff; border-radius: 10px; background: #00b8ff; color: #05060e; font-weight: bold; cursor: pointer; }
+.hidden { display: none !important; }
